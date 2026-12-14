@@ -15,16 +15,10 @@ Ultimate Vocal Remover 6 的简体中文界面语言包。对应 UVR **6.0.2**�
 
 ## 放到哪里
 
-把这两个文件复制到 UVR 安装目录下的这个文件夹：
+安装目录是 `UVR.exe` 所在的文件夹。把这两个文件复制到它下面的：
 
 ```text
-<UVR 安装目录>\core\uvr6\ui\translations\
-```
-
-例如安装在 `E:\UltimateVocalRemover6` 时，完整路径是：
-
-```text
-E:\UltimateVocalRemover6\core\uvr6\ui\translations\
+<UVR 安装目录>\uvr6\ui\translations\
 ```
 
 这个文件夹里本来就有 `uvr6_es.qm`、`uvr6_fr.qm` 等文件。两个中文文件和它们放在一起，不要新建别的目录，也不要改文件名。
