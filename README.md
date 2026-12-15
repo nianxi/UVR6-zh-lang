@@ -4,9 +4,15 @@
 
 它只做中文翻译，不包含模型，也不修改 UVR 程序本身。
 
+## 下载
+
+[下载中文语言包（UVR6-zh.zip）](https://github.com/nianxi/UVR6-zh-lang/raw/master/UVR6-zh.zip)
+
+点开即可下载。压缩包里是 `uvr6_zh.qm` 和 `qtbase_zh.qm`，解压后按「放到哪里」复制到 UVR。
+
 ## 文件
 
-语言文件都在 [`translations`](translations) 目录里。两个都要复制到 UVR：
+不想下载上面的zip? 语言文件都在 [`translations`](translations) 目录里。两个都要复制到 UVR：
 
 | 文件 | 作用 |
 | --- | --- |
